@@ -1,8 +1,10 @@
 # Калькулятор Corner Shop
 
+[![Tests](https://github.com/vladsu-dev/corner-shop-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/vladsu-dev/corner-shop-calculator/actions/workflows/tests.yml)
+
 Решение проекта **Corner Shop Calculator** курса «Основы Python с практическими проектами» на Hyperskill.
 
-Проект пройден полностью: **3/3 этапа**, награда **+70 гемов** за проект. Внешних зависимостей нет — нужен только Python 3.
+Проект пройден полностью: **3/3 этапа**. Внешних зависимостей нет — нужен только Python 3.
 
 ## Структура
 
@@ -39,3 +41,7 @@ Net income: $3200
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Vladislav Subarev.
